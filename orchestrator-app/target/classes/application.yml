@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: orchestrator-app
+
+logging:
+  level:
+    com.example.orchestrator: DEBUG
+    io.github.resilience4j: DEBUG
